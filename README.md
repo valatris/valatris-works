@@ -72,6 +72,6 @@ Setiap materi yang diproduksi oleh Valatris melewati 3 lapis pemeriksaan:
 ---
 
 ## 📬 Hubungi Valatris Studio
-- **GitHub:** [latifarxrf](https://github.com/latifarxrf)
+- **GitHub:** [valatris](https://github.com/valatris)
 - **Instagram:** [@valatris.works](https://instagram.com)
 - **Lokasi:** Surabaya, Indonesia (Tersedia untuk kerjasama remote global)
